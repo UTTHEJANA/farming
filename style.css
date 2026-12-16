@@ -1,0 +1,43 @@
+/* Local Farmer Information System - green & white theme */
+:root { --g-dark:#1b5e20; --g-main:#2e7d32; --g-light:#e8f5e9; --g-accent:#66bb6a; --text:#1f2d1f; }
+body { font-family: 'Poppins','Segoe UI',Arial,sans-serif; color: var(--text); background:#f8fdf8; }
+a { color: var(--g-main); }
+.site-nav { background: linear-gradient(90deg, var(--g-dark), var(--g-main)); box-shadow: 0 2px 10px rgba(0,0,0,.2); }
+.site-nav .nav-link { color: rgba(255,255,255,.88); font-weight: 500; border-radius: 6px; padding: .45rem .7rem; transition: .2s; }
+.site-nav .nav-link:hover, .site-nav .nav-link.active { color:#fff; background: rgba(255,255,255,.18); }
+.btn-success { background: var(--g-main); border-color: var(--g-main); }
+.btn-success:hover { background: var(--g-dark); border-color: var(--g-dark); transform: translateY(-1px); }
+.btn-outline-success { color: var(--g-main); border-color: var(--g-main); }
+.btn-outline-success:hover { background: var(--g-main); border-color: var(--g-main); }
+.btn { transition: .2s; }
+.hero { background: linear-gradient(rgba(10,70,25,.62), rgba(10,70,25,.55)), url('../images/hero.svg') center/cover no-repeat; padding: 110px 0 100px; }
+.announce { background: #fff8e1; color:#5d4037; font-size:.95rem; border-bottom:1px solid #ffe082; }
+.section-title { color: var(--g-dark); font-weight: 700; margin-bottom: 1.2rem; position: relative; padding-bottom:.5rem; }
+.section-title::after { content:''; display:block; width:60px; height:4px; background: var(--g-accent); border-radius:2px; margin-top:.4rem; }
+.text-center.section-title::after { margin-left:auto; margin-right:auto; }
+.card { border:0; border-radius: 14px; box-shadow: 0 2px 12px rgba(27,94,32,.10); }
+.hover-lift, .service-card, .crop-card { transition: transform .25s, box-shadow .25s; }
+.hover-lift:hover, .service-card:hover, .crop-card:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(27,94,32,.22); }
+.service-card .icon { font-size: 2.8rem; }
+.crop-icon { font-size: 4rem; text-align:center; padding: 1rem; background: linear-gradient(135deg, var(--g-light), #c8e6c9); border-radius: 14px 14px 0 0; }
+.stat { background: var(--g-light); border-radius: 12px; padding: .8rem; font-weight:500; }
+.stat .num { font-size: 1.8rem; font-weight: 700; color: var(--g-main); }
+.weather-card { background: linear-gradient(135deg, #2e7d32, #43a047); color:#fff; }
+.contact-strip { background: linear-gradient(135deg, var(--g-dark), var(--g-main)); color:#fff; }
+.welcome-card { background: linear-gradient(135deg, var(--g-dark), var(--g-accent)); color:#fff; }
+.feedback-box { background: var(--g-light); }
+.page-head { background: linear-gradient(120deg, var(--g-dark), var(--g-main)); color:#fff; padding: 40px 0; }
+.page-head h1 { font-weight:700; font-size: 2rem; }
+.form-card { border-top: 5px solid var(--g-main); }
+.form-control:focus, .form-select:focus { border-color: var(--g-accent); box-shadow: 0 0 0 .2rem rgba(46,125,50,.2); }
+.scheme-head { background: var(--g-light); color: var(--g-dark); border-radius: 14px 14px 0 0 !important; }
+.row-sample td { background: #fffdf2; }
+.mini { background: var(--g-light); border-radius: 12px; padding: .8rem; height:100%; }
+.safety { color:#b71c1c; }
+.site-footer { background: var(--g-dark); color: #e8f5e9; }
+.site-footer a { color:#c8e6c9; text-decoration:none; } .site-footer a:hover { color:#fff; text-decoration:underline; }
+.admin-body { background:#f1f8f2; }
+.admin-stat { transition:.2s; } .admin-stat:hover { transform: translateY(-4px); }
+.table-success { --bs-table-bg: var(--g-light); }
+#backTop { position:fixed; right:18px; bottom:18px; display:none; z-index:99; border-radius:50%; width:44px; height:44px; }
+@media (max-width: 576px) { .hero { padding: 70px 0 60px; } .hero h1 { font-size: 2.2rem; } .page-head h1 { font-size:1.6rem; } }
